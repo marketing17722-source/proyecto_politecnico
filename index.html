@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politécnico Eugenio Miches Jiménez</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="barra">
+    <button id="btnMenu" class="btn-menu" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <a href="#inicio" class="marca">
+      <!-- Si tienes el logo, cambia este <b> por <img src="URL_DEL_LOGO" alt=""> -->
+      <b aria-hidden="true">EM</b>
+      <span>Politécnico Eugenio Miches Jiménez</span>
+    </a>
+    <button id="btnLogin" class="btn btn-linea">Iniciar sesión</button>
+  </header>
+
+  <div id="fondoMenu" class="fondo-menu"></div>
+  <nav id="menu" class="menu" aria-label="Menú principal">
+    <p class="menu-titulo">Menú</p>
+    <a href="#informacion">Información y ubicación</a>
+    <a href="#modalidades">Modalidades de estudio</a>
+    <a href="#general">General</a>
+    <a href="#avisos">Avisos</a>
+  </nav>
+
+  <section id="inicio" class="portada">
+    <div class="portada-texto">
+      <h1>Politécnico Eugenio Miches Jiménez</h1>
+      <p>Formamos estudiantes con conocimiento, disciplina y valores para el futuro de Miches.</p>
+      <div class="acciones">
+        <a href="#modalidades" class="btn btn-solido">Ver modalidades</a>
+        <a href="#informacion" class="btn btn-linea">Cómo llegar</a>
+      </div>
+      <p class="distrito">Distrito Educativo 12-04, Miches, El Seibo</p>
+    </div>
+    <div class="portada-foto">
+      <!-- FOTO DE PORTADA: pega aquí la URL (mejor una foto vertical) -->
+      <img src="https://placehold.co/800x960?text=Foto+del+centro" alt="Fachada del politécnico">
+    </div>
+  </section>
+
+  <main>
+    <section id="informacion" class="seccion">
+      <div class="encabezado">
+        <h2>Información y ubicación</h2>
+        <p>Visítanos o comunícate con la dirección del centro.</p>
+      </div>
+      <div class="ubicacion revelar">
+        <dl class="datos">
+          <div><dt>Distrito</dt><dd>12-04</dd></div>
+          <div><dt>Municipio</dt><dd>Miches, provincia El Seibo</dd></div>
+          <div><dt>Teléfono</dt><dd>(809) 000-0000</dd></div> <!-- CAMBIAR -->
+          <div><dt>Correo</dt><dd>correo@ejemplo.com</dd></div> <!-- CAMBIAR -->
+          <div><dt>Horario</dt><dd>Lunes a viernes, de 8:00 a.m. a 4:00 p.m.</dd></div> <!-- CONFIRMAR -->
+        </dl>
+        <iframe class="mapa" title="Mapa del politécnico" loading="lazy"
+          src="https://www.google.com/maps?q=18.9823835,-69.0627177&z=17&output=embed"></iframe>
+      </div>
+    </section>
+
+    <section id="modalidades" class="seccion seccion-oscura">
+      <div class="encabezado">
+        <h2>Modalidades de estudio</h2>
+        <p>La oferta académica y técnica del centro.</p>
+      </div>
+      <!-- CAMBIA estas modalidades por las reales del centro -->
+      <div class="modalidades">
+        <article class="modalidad revelar">
+          <h3>Modalidad Académica</h3>
+          <p>Preparación general para continuar estudios universitarios.</p>
+        </article>
+        <article class="modalidad revelar">
+          <h3>Técnico en Informática</h3>
+          <p>Soporte de equipos, redes y desarrollo de aplicaciones.</p>
+        </article>
+        <article class="modalidad revelar">
+          <h3>Técnico en Hostelería y Turismo</h3>
+          <p>Atención al visitante y servicios turísticos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="general" class="seccion">
+      <div class="encabezado">
+        <h2>General</h2>
+        <p>Quiénes somos y los espacios donde aprendemos.</p>
+      </div>
+
+      <!-- Reemplaza por la misión, visión y valores oficiales -->
+      <div class="identidad revelar">
+        <article>
+          <h3>Misión</h3>
+          <p>Ofrecer una educación integral y de calidad que desarrolle competencias académicas, técnicas y humanas en nuestros estudiantes.</p>
+        </article>
+        <article>
+          <h3>Visión</h3>
+          <p>Ser un politécnico de referencia en la región por su excelencia, innovación y compromiso con la comunidad.</p>
+        </article>
+        <div class="valores">
+          <h3>Valores</h3>
+          <ul>
+            <li>Respeto</li><li>Responsabilidad</li><li>Honestidad</li>
+            <li>Solidaridad</li><li>Disciplina</li><li>Compromiso</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="subtitulo">Nuestras áreas</h3>
+      <!-- FOTOS: pega la URL de cada imagen dentro de src="..." -->
+      <div class="areas">
+        <figure class="area revelar">
+          <img src="https://placehold.co/900x600?text=Direccion" alt="Dirección" loading="lazy">
+          <figcaption><h4>Dirección</h4><p>Gestión y atención a padres y estudiantes.</p></figcaption>
+        </figure>
+        <figure class="area revelar">
+          <img src="https://placehold.co/900x600?text=Comedor" alt="Comedor" loading="lazy">
+          <figcaption><h4>Comedor</h4><p>Donde los estudiantes reciben su alimentación.</p></figcaption>
+        </figure>
+        <figure class="area revelar">
+          <img src="https://placehold.co/900x600?text=Cancha" alt="Cancha" loading="lazy">
+          <figcaption><h4>Cancha</h4><p>Deportes, educación física y recreación.</p></figcaption>
+        </figure>
+        <figure class="area revelar">
+          <img src="https://placehold.co/900x600?text=Acto+civico" alt="Lugar del acto cívico" loading="lazy">
+          <figcaption><h4>Lugar del acto cívico</h4><p>Donde rendimos honor a los símbolos patrios.</p></figcaption>
+        </figure>
+        <figure class="area revelar">
+          <img src="https://placehold.co/900x600?text=Aulas" alt="Aulas" loading="lazy">
+          <figcaption><h4>Aulas</h4><p>Espacios de enseñanza y aprendizaje.</p></figcaption>
+        </figure>
+        <figure class="area revelar">
+          <img src="https://placehold.co/900x600?text=Laboratorio" alt="Laboratorio de informática" loading="lazy">
+          <figcaption><h4>Laboratorio de informática</h4><p>Prácticas con equipos y tecnología.</p></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="avisos" class="seccion seccion-suave">
+      <div class="encabezado">
+        <h2>Avisos</h2>
+        <p>Noticias y comunicados para estudiantes y familias.</p>
+      </div>
+
+      <div id="panelAdmin" class="panel-admin" hidden>
+        <strong>Panel del administrador</strong>
+        <div class="acciones">
+          <label class="btn btn-solido">Importar CSV
+            <input type="file" id="archivo" accept=".csv" hidden>
+          </label>
+          <button id="btnExportar" class="btn btn-linea">Exportar CSV</button>
+          <button id="btnPlantilla" class="btn btn-linea">Descargar plantilla</button>
+        </div>
+      </div>
+
+      <div id="listaAvisos" class="lista-avisos"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Politécnico Eugenio Miches Jiménez</strong><br>Distrito Educativo 12-04, Miches, República Dominicana</p>
+    <p>© <span id="anio"></span> Todos los derechos reservados</p>
+  </footer>
+
+  <dialog id="modalLogin">
+    <form id="formLogin">
+      <button type="button" id="cerrarModal" class="cerrar" aria-label="Cerrar">×</button>
+      <h3>Acceso del administrador</h3>
+      <label>Correo
+        <input type="email" id="correo" required autocomplete="username">
+      </label>
+      <label>Contraseña
+        <input type="password" id="clave" required autocomplete="current-password">
+      </label>
+      <button class="btn btn-solido" type="submit">Entrar</button>
+      <p id="errorLogin" class="error" role="alert"></p>
+    </form>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>
